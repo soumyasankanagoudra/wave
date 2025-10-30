@@ -1,0 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?familt=stylish&display=swap');
+
+body{
+    height:90vh;
+background-image:url('https://www.becbgk.edu/img/bg-img/bg-13.jpg');
+background-repeat:no-repeat;
+background-size:cover;
+font-family:'stylish',sans-serif;
+font-size:23px;
+}

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basaveshwar Engineering College</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+        }
+
+        header {
+            background-color: #00274c;
+            color: white;
+            padding: 1rem;
+            display: flex;
+            align-items: center;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        header .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        header .logo img {
+            height: 50px;
+            margin-right: 1rem;
+        }
+
+        nav {
+            background-color: #333;
+            color: white;
+            width: 30%;
+            padding: 20px;
+            overflow-y: auto;
+            flex-shrink: 0;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        nav ul li {
+            padding: 10px 0;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            display: block;
+            transition: background-color 0.3s;
+        }
+
+        nav ul li a:hover {
+            background-color: #004b8d;
+        }
+
+        .content {
+            flex-grow: 1;
+            overflow: hidden;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .scrolling-images {
+            display: flex;
+            animation: scroll 10s linear infinite;
+        }
+
+        .scrolling-images img {
+            width: 100%;
+            height: auto;
+        }
+
+        @keyframes scroll {
+            0% {
+                transform: translateX(0);
+            }
+            100% {
+                transform: translateX(-100%);
+            }
+        }
+
+        .container {
+            text-align: center;
+            margin-top: 20px;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 10px;
+            color: white;
+        }
+
+        .form-group select {
+            width: 100%;
+            padding: 10px;
+            margin: 0;
+            box-sizing: border-box;
+        }
+    </style>
+    <script>
+        function goToPage(select) {
+            var url = select.value;
+            if (url) {
+                window.location.href = url;
+            }
+        }
+    </script>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="https://www.becbgk.edu/img/core-img/BEC%20logo_04.png" alt="BEC Logo">
+            <h1>BASAVESHWAR AUTONOMOUS ENGINEERING COLLEGE (BELAGAVI UNIVERSITY AFFILIATED) BAGALKOT</h1>
+        </div>
+    </header>
+    <div style="display: flex; flex-grow: 1;">
+        <nav>
+            <div class="container">
+                <div class="form-group">
+                    <label for="branches">Branches (UG & PG):</label>
+                    <select id="branches" onchange="goToPage(this)">
+                        <option value="">Select a Branch</option>
+                        <optgroup label="UG">
+                            <option value="#AI_ML">AI & ML</option>
+                            <option value="#Automobile">Automobile Engg.</option>
+                            <option value="#Biotechnology">Biotechnology</option>
+                            <option value="#Civil">Civil Engg.</option>
+                            <option value="#CSE">Computer Science & Engg.</option>
+                            <option value="#ECE">Electronics & Communication Engg.</option>
+                            <option value="#EEE">Electrical & Electronics Engg.</option>
+                            <option value="#EIE">Electronics & Instrumentation Engg.</option>
+                            <option value="#IPE">Industrial & Production Engg.</option>
+                            <option value="#ISE">Information Science & Engg.</option>
+                            <option value="#Mechanical">Mechanical Engg.</option>
+                            <option value="#EEC">Electronics & Computer Engg.</option>
+                            <option value="#Physics">Physics</option>
+                            <option value="#Chemistry">Chemistry</option>
+                            <option value="#Mathematics">Mathematics</option>
+                            <option value="#Humanities">Humanities</option>
+                        </optgroup>
+                        <optgroup label="PG">
+                            <option value="#Environmental">Environmental Engg.</option>
+                            <option value="#Geotechnical">Geo-Technical Engg.</option>
+                            <option value="#Structural">Structural Engg.</option>
+                            <option value="#MachineDesign">Machine Design</option>
+                            <option value="#MCA">MCA</option>
+                            <option value="#MBA">MBA</option>
+                        </optgroup>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="calendar">Calendar:</label>
+                    <select id="calendar" onchange="goToPage(this)">
+                        <option value="">Select Semester</option>
+                        <option value="http://localhost/wavesql/calendar.php">1st Semester</option>
+                        <option value="http://localhost/wavesql/calendar 2.php">2nd Semester</option>
+                        <!-- Add more options as needed -->
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="course">Course:</label>
+                    <select id="course" onchange="goToPage(this)">
+                        <option value="">Select Semester</option>
+                        <option value="http://localhost/wavesql/course.php">1st Semester</option>
+                        <option value="http://localhost/wavesql/course2.php">2nd Semester</option>
+                        <!-- Add more options as needed -->
+                    </select>
+                </div>
+                <ul>
+                    <li><a href="abc">Result</a></li>
+                    <li><a href="http://localhost/wavesql/attendance.php">My Attendance</a></li>
+                    <li><a href="http://localhost/wavesql/payment.php">Online Payments</a></li>
+                    <li><a href="">Hall Ticket</a></li>
+                    <li><a href="#announcements">Announcements</a></li>
+                    <li><a href="#profile">My Profile</a></li>
+                    <li><a href="vehicle.html">User Vehicle</a></li>
+                    <li><a href="#backlog">Backlog Registration</a></li>
+                    <li><a href="#mentorship">Mentor Mentee</a></li>
+                    <li><a href="#graduation">My Graduation</a></li>
+                    <li><a href="#assignments">Assignments</a></li>
+                    <li><a href="#placement-info">Placement Info</a></li>
+                    <li><a href="#placements">My Placements</a></li>
+                    <li><a href="#non-cognitive-scores">Noncognitive Scores</a></li>
+                </ul>
+            </div>
+        </nav>
+        <div class="content">
+            <div class="scrolling-images">
+                <img src="https://www.becbgk.edu/img/dept/BT.jpg" alt="Image 1">
+                <img src="https://www.becbgk.edu/img/dept/EE.jpg" alt="Image 2">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9BkGx-YqjzRUXQmpifZGkMDClTO2Q9XF2RA&s" alt="Image 3">
+            </div>
+        </div>
+    </div>
+</body>
+</html>

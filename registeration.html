@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registeration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 600px;
+            margin: auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        label {
+            font-weight: bold;
+        }
+        input[type="text"],
+        input[type="number"],
+        select {
+            width: calc(100% - 12px);
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+            font-size: 14px;
+        }
+        input[type="submit"] {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        input[type="submit"]:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Registration Form</h2>
+        <form action="information.php" method="post">
+            <div class="form-group">
+                <label for=" user name"> user Name:</label>
+                <input type="text" id=" username" name="username" required>
+            </div>
+            <div class="form-group">
+                <label for="name">password:</label>
+                <input type="text" id="name" name="password" required>
+            </div>
+           
+            <div class="form-group">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="usn">USN:</label>
+                <input type="text" id="usn" name="usn" required>
+            </div>
+            <div class="form-group">
+                <label for="semester">Semester:</label>
+                <input type="number" id="semester" name="semester" required>
+            </div>
+            <div class="form-group">
+                <label for="section">Section:</label>
+                <input type="text" id="section" name="section" required>
+            </div>
+            <div class="form-group">
+                <label for="program">Program:</label>
+                <select id="program" name="program" required>
+                    <option value="">Select Program</option>
+                    <option value="B.Tech">B.Tech</option>
+                    <option value="B.Sc">B.Sc</option>
+                    <option value="BA">BA</option>
+                    <!-- Add more options as needed -->
+                </select>
+            </div>
+            <h3>Other Information</h3>
+            <div class="form-group">
+                <label for="sslc_marks">SSLC Marks:</label>
+                <input type="number" class="form-control" id="sslcmarks" name="sslcmarks">
+            </div>
+            <div class="form-group">
+                <label for="puc_marks">PUC Marks:</label>
+                <input type="number" class="form-control" id="pucmarks" name="pucmarks">
+            </div>
+            <div class="form-group">
+                <label for="dob">Date of Birth:</label>
+                <input type="date"  class="form-control" id="dateofbirth" name="dateofbirth" required>
+            </div>
+            <div class="form-group">
+                <label for="bloodgroup">Blood Group:</label>
+                <input type="text"  class="form-control" id="bloodgroup" name="bloodgroup">
+            </div>
+            <h3>Qualifying Examination</h3>
+            <div class="form-group">
+                <label for="examrank">Exam Rank:</label>
+                <input type="number"  class="form-control" id="examrank" name="examrank">
+            </div>
+            <div class="form-group">
+                <label for="examscore">Exam Score:</label>
+                <input type="number"  class="form-control" id="examscore" name="examscore">
+            </div>
+            <h3>Parents Details</h3>
+            <div class="form-group">
+                <label for="father_name">Father's Name:</label>
+                <input type="text"  class="form-control" id="fathersname" name="fathersname">
+            </div>
+            <div class="form-group">
+                <label for="father_mobile">Father's Mobile Number:</label>
+                <input type="number"  class="form-control" id="fathermobilenumber" name="fathermobilenumber">
+            </div>
+            <div class="form-group">
+                <label for="mother_name">Mother's Name:</label>
+                <input type="text" class="form-control"  id="mothername" name="mothername">
+            </div>
+            <div class="form-group">
+                <label for="mother_mobile">Mother's Mobile Number:</label>
+                <input type="number"  class="form-control" id="mothermobilenumber" name="mothermobilenumber">
+            </div>
+            <input type="submit" value="Submit">
+        </form>
+    </div>
+</body>
+</html>
